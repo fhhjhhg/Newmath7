@@ -1,0 +1,8 @@
+{
+  "name": "Remix DashMetric",
+  "description": "A centralized dashboard for tracking your key performance indicators and real-time data metrics in one unified view.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
